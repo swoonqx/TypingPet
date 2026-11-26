@@ -21,11 +21,11 @@
 원하는 이미지를 사용해 나만의 캐릭터를 만들 수 있으며,  
 GIF / APNG 애니메이션, 키·마우스·게임패드 패턴, 프리셋, 멀티 펫 기능을 지원합니다.
 
-> **Latest Version: v5.0.2**
+> **Latest Version: Windows v5.0.2 · Mac v5.0.3**
 
 [❔FAQ/CONTACT ](https://swoonqx.github.io/TypingPet_FAQ/)
 
-[🛍️ Microsoft Store](https://apps.microsoft.com/detail/9mxxmx8hxbl4?cid=DevShareMCLPCS&hl=ko-KR&gl=KR) · 📥 최신 버전 다운로드 ([Win](https://github.com/swoonqx/TypingPet/releases/download/v5.0.2/TypingPet_v5.0.2_win.zip), [Mac](https://github.com/swoonqx/TypingPet/releases/download/v5.0.2/TypingPet_v5.0.2_mac.zip)) · [📝 업데이트 내역](CHANGELOG.md)
+[🛍️ Microsoft Store](https://apps.microsoft.com/detail/9mxxmx8hxbl4?cid=DevShareMCLPCS&hl=ko-KR&gl=KR) · 📥 최신 버전 다운로드 ([Win](https://github.com/swoonqx/TypingPet/releases/download/v5.0.2/TypingPet_v5.0.2_win.zip), [Mac](https://github.com/swoonqx/TypingPet/releases/download/v5.0.3/TypingPet_v5.0.3_mac.zip)) · [📝 업데이트 내역](CHANGELOG.md)
 
 ---
 
@@ -46,6 +46,17 @@ GIF / APNG 애니메이션, 키·마우스·게임패드 패턴, 프리셋, 멀�
 - 🛠️ 오류 발생 시 `%AppData%\TypingPet\error.log`에 원인이 기록됩니다.
 - 🔒 입력한 키의 내용은 저장하거나 전송하지 않습니다.
 - 🌐 프로그램 자체는 인터넷에 접속하지 않습니다.
+
+---
+
+# 🆕 v5.0.3 업데이트 (Mac)
+
+## 수정
+
+- Mac에서 **Command 키를 패턴 트리거로 쓸 수 없던 문제**를 수정했습니다. 이제 `Command + Z`처럼 등록하고 사용할 수 있습니다.
+  - Windows의 Ctrl 키를 Mac에서는 Command 키로 인식합니다. Control 키도 같은 키로 인식합니다.
+  - Windows에서 만든 `Ctrl + ...` 패턴이 든 프리셋은 Mac에서 Command로 그대로 동작합니다.
+- Windows 버전은 바뀐 내용이 없어 v5.0.2 그대로입니다.
 
 ---
 
@@ -88,7 +99,7 @@ Typing Pet은 **GitHub Releases**를 통해 배포합니다.
 Release 페이지의 Assets에서 사용하는 컴퓨터에 맞는 파일을 받습니다.
 
 - **Windows** — [`TypingPet_v5.0.2_win.zip`](https://github.com/swoonqx/TypingPet/releases/download/v5.0.2/TypingPet_v5.0.2_win.zip)을 받아 압축을 풀고 `TypingPet.exe`를 실행합니다.
-- **Mac** — [`TypingPet_v5.0.2_mac.zip`](https://github.com/swoonqx/TypingPet/releases/download/v5.0.2/TypingPet_v5.0.2_mac.zip)을 받아 압축을 풀고 `Typing Pet` 앱을 실행합니다. (macOS 11 이상, Apple Silicon / Intel 공용)
+- **Mac** — [`TypingPet_v5.0.3_mac.zip`](https://github.com/swoonqx/TypingPet/releases/download/v5.0.3/TypingPet_v5.0.3_mac.zip)을 받아 압축을 풀고 `Typing Pet` 앱을 실행합니다. (macOS 11 이상, Apple Silicon / Intel 공용)
 
 ### Mac에서 처음 실행할 때
 

@@ -4,6 +4,15 @@ Typing Pet의 버전별 주요 변경사항을 기록합니다.
 
 ---
 
+## [5.0.3] - 2026 (Mac)
+
+### Fixed
+
+- Mac에서 Command 키를 패턴 트리거로 등록할 수 없던 문제를 수정했습니다. 패턴 등록 화면이 Command가 눌린 입력을 받지 않았고, 펫도 Control 키만 확인했습니다. 이제 Windows의 Ctrl 키를 Mac에서는 Command 키로 인식하며, Control 키도 같은 키로 인식합니다. 전에 `Control + Z`로 등록해 둔 패턴도 `Command + Z`로 동작하고, Windows에서 만든 `Ctrl + ...` 프리셋도 Mac에서 Command로 동작합니다.
+- Windows 버전은 바뀐 내용이 없습니다.
+
+---
+
 ## [5.0.2] - 2026
 
 ### Fixed
